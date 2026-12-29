@@ -23,4 +23,4 @@ the error message, and your environment (OS, Node version).
 
 ## Contact
 
-Helbert Paranhos / Strat Academy — contato@helbertparanhos.com.br
+Helbert Paranhos — contato@helbertparanhos.com.br
